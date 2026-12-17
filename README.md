@@ -12,10 +12,6 @@
 - Tools: Git, GitHub, VS Code, PowerBI , Tabulae
 - Currently Exploring: Machine Learning, Data Analytics
 
-   Projects
--  Student Skill Exchange Portal
--  Data Science Practice Projects
--  Academic and Personal Programming Projects
 
   Areas of Interest 
 – Data Science
