@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**srushti-ghuge0306/srushti-ghuge0306** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Hi, I'm Srushti Ghuge 
 
-Here are some ideas to get you started:
+ Third-Year B.Tech Computer Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ Aspiring Data Scientist | AI & Machine Learning Enthusiast
+
+
+   Technical Skills
+- Languages: Python, SQL, Mysql , MongoDB
+- Web Development: HTML, CSS 
+- Tools: Git, GitHub, VS Code, PowerBI , Tabulae
+- Currently Exploring: Machine Learning, Data Analytics
+
+   Projects
+-  Student Skill Exchange Portal
+-  Data Science Practice Projects
+-  Academic and Personal Programming Projects
+
+  Areas of Interest 
+– Data Science
+-AI
+-Data Analytics
+-Web Development.
+
+- LinkedIn: Add your LinkedIn profile link
+
+
+
